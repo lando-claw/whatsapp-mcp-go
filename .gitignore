@@ -1,0 +1,6 @@
+*.exe
+~*.exe
+*_test.go
+*_test_old.go
+vendor/
+Godeps/
